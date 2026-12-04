@@ -18,6 +18,7 @@ For opening use Power BI desktop and download the data
 
 <img width="1425" height="801" alt="image" src="https://github.com/user-attachments/assets/28b573c9-0177-46ab-a2ac-840b6c592bbd" />
 
+## Data table descritions
 
 ### Region
 
