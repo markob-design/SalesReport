@@ -1,6 +1,8 @@
 # SalesReport
 This is a demo project with synthetic data. The report is done in Power BI..
 
+The soure data is CSV and Excel files.
+
 The project displays the following data:
 - :clock1230: sales over time
 -  :dollar: profitability of products
