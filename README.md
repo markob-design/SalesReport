@@ -1,5 +1,5 @@
 # SalesReport
-This is a demo project with synthetic data.
+This is a demo project with synthetic data. The report is done in Power BI..
 
 The project displays the following data:
 - :clock1230: sales over time
